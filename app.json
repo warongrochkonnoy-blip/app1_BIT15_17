@@ -7,7 +7,7 @@
     "icon": "./assets/images/icon.png",
     "scheme": "app1bit1599",
     "userInterfaceStyle": "automatic",
-    "ios": {
+    "ios": { 
       "icon": "./assets/expo.icon"
     },
     "android": {
